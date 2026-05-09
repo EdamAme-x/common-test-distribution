@@ -1,3 +1,5 @@
+[![Discord](https://img.shields.io/badge/Discord-evex-5865F2?logo=discord&logoColor=white)](https://discord.gg/evex)
+
 # Common Test Answer-Choice Distribution
 
 Statistical analysis of which answer choices appear most often as the correct
